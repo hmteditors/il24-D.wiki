@@ -58,15 +58,21 @@ so that fish could not chew on the line.
 
 ---
 
+#More Evidence
+##From Plutarch's "Whether Land or Sea Animals are Cleverer" in *Moralia* and W. Houghton's "Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen" in *Nature and Art*
+
+---
+
 ![fishing rod][rod]
 
 [rod]: https://raw.githubusercontent.com/hmteditors/il24-D/master/GreekRod.png
 
 ---
 
+#References
 
+Houghton, W. “Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen.” Nature and Art. Ed. F.B. Ward. Vol. 1. London: Day & Son, 1866. 
 
----
+Plutarch. “Whether Land or Sea Animals are Cleverer”. Moralia. Vol. 4
 
-
-
+Check them out [here](https://books.google.com/books?id=RlkFAAAAQAAJ&pg=PP14&lpg=PP14&dq=fishing+lines+covering+bull+horn&source=bl&ots=5mroS-rIwH&sig=1YNRmOugn1gw4LGckEPSnRPouJw&hl=en&sa=X&ved=0ahUKEwj05Zv1oNvNAhWj44MKHWvnC8wQ6AEILjAC#v=onepage&q=fishing%20lines%20covering%20bull%20horn&f=false) and [here](http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Intelligence_of_Animals*/C.html)
