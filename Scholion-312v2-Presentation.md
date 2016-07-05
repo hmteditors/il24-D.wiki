@@ -66,14 +66,6 @@ so that fish could not chew on the line.
 
 ---
 
-#Corresponding Scholion
-
-![Scholion2][il16-214r5]
-
-[il16-214r5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA214RN-0385.tif&RGN=0.614,0.3844,0.193,0.0533&WID=9000&CVT=JPEG
-
----
-
 #Σύριγξ
 
 From Suda On Line:
@@ -108,7 +100,7 @@ Thereafter, fish writhing, he catches it and flings it to the surface”
 
 ---
 
-“Some misunderstand this and imagine that the ancients used ox-hair for their lines, alleging that keras means "hair" and for this reason keirasthai means "to have one's hair cut" and koura is a "haircut" and the keroplastes in Archilochus is one who is fond of trimming and beautifying the hair. But this is not so: they use horse-hair which they take from males, for mares by wetting the hair with their urine make it weak. Aristarchus declares that there is nothing erudite or subtle in these lines; the fact is that a small piece of horn was attached to the line in front of the hook, since the fish, when they are confronted by anything else, chew the line in two.”
+“Some misunderstand this and imagine that the ancients used ox-hair for their lines, alleging that keras means "hair" and for this reason keirasthai means "to have one's hair cut" and koura is a "haircut" and the keroplastes in Archilochus is one who is fond of trimming and beautifying the hair. But this is not so: they use horse-hair which they take from males, for mares by wetting the hair with their urine make it weak. [Aristarchus] declares that there is nothing erudite or subtle in these lines; the fact is that a small piece of horn was attached to the line in front of the hook, since the fish, when they are confronted by anything else, chew the line in two.”
 
 ---
 
@@ -126,9 +118,11 @@ beta,381
 
 ---
 
-## Most significant point?
+#An Ancient Debate
 
+![Scholion2][il16-214r5]
 
+[il16-214r5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA214RN-0385.tif&RGN=0.614,0.3844,0.193,0.0533&WID=9000&CVT=JPEG
 
 ---
 
