@@ -64,6 +64,21 @@ so that fish could not chew on the line.
 
 ---
 
+![Scholion2][il16-214r5]
+
+[il16-214r5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA214RN-0385.tif&RGN=0.614,0.3844,0.193,0.0533&WID=9000&CVT=JPEG
+
+---
+
+ἐκ πόντοιο θύραζε λίνῳ:
+
+**αἱ γὰρ ορμίαι λιναι περι ὰς ῆπτον συρίγγα κεράτινα ἵνα 
+μὴ ἀπο πρώγωσιν οἱ ἰχθύες τὸ λίνον ⁑**
+
+For the linens of the fishing rods were bound around a conduit of horn so that the fishes would not chew away at the linen.
+ 
+---
+
 #Σύριγξ
 
 Suda: sigma, 1664
@@ -118,21 +133,6 @@ Suda: beta, 381
 
 Βοὸς κέρας: Ὅμηρος: ἥτε κατ' ἀγραύλοιο βοὸς κέρας ἐμβεβαυῖα. κατεσκεύαζον γὰρ σύριγγα ἐκ κέρατος βοείου, ἣν περιετίθεσαν τῇ ὁρμιᾷ, ἵνα μὴ οἱ ἰχθύες ἀποτρώγωσι τὸ λίνον.
 
----
-
-![Scholion2][il16-214r5]
-
-[il16-214r5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA214RN-0385.tif&RGN=0.614,0.3844,0.193,0.0533&WID=9000&CVT=JPEG
-
----
-
-ἐκ πόντοιο θύραζε λίνῳ:
-
-**αἱ γὰρ ορμίαι λιναι περι ὰς ῆπτον συρίγγα κεράτινα ἵνα 
-μὴ ἀπο πρώγωσιν οἱ ἰχθύες τὸ λίνον ⁑**
-
-For the linens of the fishing rods were bound around a conduit of horn so that the fishes would not chew away at the linen.
- 
 ---
 
 #Back To Houghton
