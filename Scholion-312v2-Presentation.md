@@ -135,10 +135,6 @@ Suda: beta, 381
 
 ---
 
-#Back To Houghton
-
----
-
 #References
 
 Houghton, W. “Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen.” Nature and Art. Ed. F.B. Ward. Vol. 1. London: Day & Son, 1866.
