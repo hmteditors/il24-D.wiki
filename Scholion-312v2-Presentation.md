@@ -60,6 +60,18 @@ so that fish could not chew on the line.
 
 ##W. Houghton's "Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen" in *Nature and Art*
 
+12.251-254 of Odyssey
+
+ὡς δ᾽ ὅτ᾽ ἐπὶ προβόλῳ ἁλιεὺς περιμήκεϊ ῥάβδῳ
+ἰχθύσι τοῖς ὀλίγοισι δόλον κατὰ εἴδατα βάλλων
+ἐς πόντον προΐησι βοὸς κέρας ἀγραύλοιο,
+ἀσπαίροντα δ᾽ ἔπειτα λαβὼν ἔρριψε θύραζε
+ 
+“So as one who fares the sea with a towering, projecting rod,
+Casting down food as bait for the miniscule fishes,
+Sending into the sea the field-dwelling ox horn
+Thereafter, fish writhing, he catches it and flings it to the surface”
+
 ---
 
 ##Plutarch's "Whether Land or Sea Animals are Cleverer" in *Moralia* 
