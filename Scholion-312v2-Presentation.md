@@ -30,7 +30,7 @@ Is set out, bearing death unto the flesh-eating fishes”*
 
 ---
 
-# The Scholion
+# The Scholia
 
 ![The Scholion][il24-312v2]
 
