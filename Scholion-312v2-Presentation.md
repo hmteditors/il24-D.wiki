@@ -68,7 +68,7 @@ so that fish could not chew on the line.
 
 #Σύριγξ
 
-From Suda On Line:
+Suda: sigma, 1664
 
 The part of the axle inserted into the nave of the wheel.
 
@@ -104,17 +104,17 @@ Thereafter, fish writhing, he catches it and flings it to the surface”
 
 ---
 
-## Suda
-
-beta,381
-
-Βοὸς κέρας: Ὅμηρος: ἥτε κατ' ἀγραύλοιο βοὸς κέρας ἐμβεβαυῖα. κατεσκεύαζον γὰρ σύριγγα ἐκ κέρατος βοείου, ἣν περιετίθεσαν τῇ ὁρμιᾷ, ἵνα μὴ οἱ ἰχθύες ἀποτρώγωσι τὸ λίνον.
-
----
-
 ![fishing rod][rod]
 
 [rod]: https://raw.githubusercontent.com/hmteditors/il24-D/master/GreekRod.png
+
+---
+
+## Suda
+
+Suda: beta, 381
+
+Βοὸς κέρας: Ὅμηρος: ἥτε κατ' ἀγραύλοιο βοὸς κέρας ἐμβεβαυῖα. κατεσκεύαζον γὰρ σύριγγα ἐκ κέρατος βοείου, ἣν περιετίθεσαν τῇ ὁρμιᾷ, ἵνα μὴ οἱ ἰχθύες ἀποτρώγωσι τὸ λίνον.
 
 ---
 
@@ -123,11 +123,6 @@ beta,381
 ![Scholion2][il16-214r5]
 
 [il16-214r5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA214RN-0385.tif&RGN=0.614,0.3844,0.193,0.0533&WID=9000&CVT=JPEG
-
----
-
-## Where do you go from here?
-
 
 ---
 
