@@ -66,6 +66,14 @@ so that fish could not chew on the line.
 
 ---
 
+#Corresponding Scholion
+
+![Scholion2][il16-214r5]
+
+[il16-214r5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA214RN-0385.tif&RGN=0.614,0.3844,0.193,0.0533&WID=9000&CVT=JPEG
+
+---
+
 #Σύριγξ
 
 From Suda On Line:
