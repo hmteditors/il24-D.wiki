@@ -60,12 +60,13 @@ so that fish could not chew on the line.
 
 #Σύριγγα
 
-[Meaning] the part of the axle inserted into the nave of the wheel.
-The nave of the wheel is also called so.[1] Sophocles [writes]: "that man [i.e. Orestes] holding fast to the very final column, was always almost keeping close to the pipe".[2]
+[From Suda On Line] 
+
+The part of the axle inserted into the nave of the wheel.
+
 **A syrinx [is] also [sc. any] longish conduit.**
-"And these men he ordered to cut a deep canal under the crest of the hill".[3]
-Also [sc. attested is the genitive] su/riggos, [meaning] a [sc. musical] pipe,[4] or a spear-case.[5] 
-The Pisidian [writes]: "which law of Euclid persuaded [someone] to measure out the wise and industrious bee, but to make the pipes [...] not in a straight line?"[6]
+
+Also σύριγγος, [meaning] a [sc. musical] pipe, or a spear-case. 
 
 ---
 ##W. Houghton's "Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen" in *Nature and Art*
