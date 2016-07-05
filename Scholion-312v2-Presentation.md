@@ -28,8 +28,7 @@ Is set out, bearing death unto the flesh-eating fishes”*
 
 ![The Scholion][il24-312v2]
 
-[il24-312v2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312VN-0814.tif&RGN=0.225,0.1419,0.668,0.0601&WID=9000&CVT=JPEG
-
+[il24-312v2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312VN-0814.tif&RGN=0.227,0.1419,0.661,0.0608&WID=9000&CVT=JPEG
 ---
 
 #Our Translation
