@@ -38,8 +38,6 @@ Is set out, bearing death unto the flesh-eating fishes”*
 
 ---
 
-#Our Translation
-
 ἥ τε κατ αγραύλοιο βοὸς κέρας:
 
 **ὅτι οὐ λεγεί βοὸς κέρας βοὸς τρίχα δια τὸ τριχίνην εῖναι τὴν
