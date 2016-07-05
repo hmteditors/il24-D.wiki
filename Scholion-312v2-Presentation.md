@@ -128,8 +128,10 @@ Suda: beta, 381
 
 ἐκ πόντοιο θύραζε λίνῳ:
 
-αἱ γὰρ ορμίαι λιναι περι ὰς ῆπτον συρίγγα κεράτινα ἵνα 
-μὴ ἀπο πρώγωσιν οἱ ἰχθύες τὸ λίνον ⁑
+**αἱ γὰρ ορμίαι λιναι περι ὰς ῆπτον συρίγγα κεράτινα ἵνα 
+μὴ ἀπο πρώγωσιν οἱ ἰχθύες τὸ λίνον ⁑**
+
+For the linens of the fishing rods were bound around a conduit of horn so that the fishes would not chew away at the linen.
  
 ---
 
