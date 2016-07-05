@@ -58,11 +58,11 @@ so that fish could not chew on the line.
 
 ---
 
-W. Houghton's "Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen" in *Nature and Art*
+##W. Houghton's "Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen" in *Nature and Art*
 
 ---
 
-Plutarch's "Whether Land or Sea Animals are Cleverer" in *Moralia* 
+##Plutarch's "Whether Land or Sea Animals are Cleverer" in *Moralia* 
 
 ---
 ![fishing rod][rod]
