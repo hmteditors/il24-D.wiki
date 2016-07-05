@@ -2,7 +2,7 @@
 
 # 312v Scholion 2
 
-Add names?
+Gaelin Helfer, Emmett Baumgarten, Grecia Leal
 
 ---
 
@@ -14,9 +14,10 @@ Add names?
 
 [il24-81]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312VN-0814.tif&RGN=0.474,0.2267,0.392,0.0661&WID=9000&CVT=JPEG
 [il24-78]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&RGN=0.215,0.6081,0.432,0.0736&WID=9000&CVT=JPEG
-24.77 – 24.82
 
 ---
+
+24.77 – 24.82
 
 *“Thus spoke Zeus, and released storm-footed Iris to bear his message.
 And in between Samos and also rugged Imbros,
@@ -143,7 +144,7 @@ beta,381
 
 Houghton, W. “Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roman Fishermen.” Nature and Art. Ed. F.B. Ward. Vol. 1. London: Day & Son, 1866.
 
-Plutarch. “Whether Land or Sea Animals are Cleverer”. Moralia. Vol. 4
+Plutarch. “Whether Land or Sea Animals are Cleverer”. Moralia. Book 12.
 
 "Σύριγξ." Suda On Line. Tr. Yannick Muller. 9 August 2012. 5 July 2015
 
