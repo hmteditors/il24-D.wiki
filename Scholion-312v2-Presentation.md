@@ -110,15 +110,13 @@ Thereafter, fish writhing, he catches it and flings it to the surface”
 
 ---
 
-## Suda
+#An Ancient Debate
 
 Suda: beta, 381
 
 Βοὸς κέρας: Ὅμηρος: ἥτε κατ' ἀγραύλοιο βοὸς κέρας ἐμβεβαυῖα. κατεσκεύαζον γὰρ σύριγγα ἐκ κέρατος βοείου, ἣν περιετίθεσαν τῇ ὁρμιᾷ, ἵνα μὴ οἱ ἰχθύες ἀποτρώγωσι τὸ λίνον.
 
 ---
-
-#An Ancient Debate
 
 ![Scholion2][il16-214r5]
 
@@ -134,5 +132,7 @@ Houghton, W. “Ancient Greek and Roman Filed Sports:  I. Ancient Greek and Roma
 Plutarch. “Whether Land or Sea Animals are Cleverer”. Moralia. Book 12.
 
 "Σύριγξ." Suda On Line. Tr. Yannick Muller. 9 August 2012. 5 July 2015
+
+"Βοὸς κέρας." Suda On Line. Tr. Jennifer Benedict. 19 April 2012. 5 July 2015
 
 Check them out [here](https://books.google.com/books?id=RlkFAAAAQAAJ&pg=PP14&lpg=PP14&dq=fishing+lines+covering+bull+horn&source=bl&ots=5mroS-rIwH&sig=1YNRmOugn1gw4LGckEPSnRPouJw&hl=en&sa=X&ved=0ahUKEwj05Zv1oNvNAhWj44MKHWvnC8wQ6AEILjAC#v=onepage&q=fishing%20lines%20covering%20bull%20horn&f=false) and [here](http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Intelligence_of_Animals*/C.html) and [here](http://www.stoa.org/sol-entries/sigma/1664)
