@@ -110,7 +110,7 @@ Thereafter, fish writhing, he catches it and flings it to the surface”
 
 ---
 
-#An Ancient Debate
+#An Ancient Dialogue
 
 [Aristarchus] declares that there is nothing erudite or subtle in these lines; the fact is that a small piece of horn was attached to the line in front of the hook, since the fish, when they are confronted by anything else, chew the line in two.”
 
