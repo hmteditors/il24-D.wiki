@@ -60,7 +60,7 @@ so that fish could not chew on the line.
 
 #Σύριγξ 
 
-[From Suda On Line] 
+From Suda On Line: 
 
 The part of the axle inserted into the nave of the wheel.
 
