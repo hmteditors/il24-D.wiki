@@ -1,5 +1,3 @@
----
-
 # 312v Scholion 2
 
 Gaelin Helfer, Emmett Baumgarten, Grecia Leal
